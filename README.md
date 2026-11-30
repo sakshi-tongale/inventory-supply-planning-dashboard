@@ -2,8 +2,6 @@
 
 An interactive supply planning dashboard built with Python and Streamlit. It monitors inventory health, calculates safety stock and reorder points, forecasts demand, and produces a 12-week supply plan with an exception log.
 
-> **Note:** This is a case study using simulated data. It does not represent real company data or results.
-
 ## Business Problem
 Planners need to balance customer service levels against inventory cost. Too little stock causes stockouts, and too much ties up cash and creates excess and obsolete (E&O) inventory. This project helps a planner see where stock is at risk and what action to take.
 
