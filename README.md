@@ -45,10 +45,6 @@ streamlit run app.py
 ```
 Open http://localhost:8501 in your browser.
 
-## Screenshots
-![Inventory health](screenshots/inventory_health.png)
-![Safety stock and ROP](screenshots/safety_stock.png)
-![Supply plan](screenshots/supply_plan.png)
 
 ## Sample Insights
 - [e.g., X of 150 items flagged Reorder Now or Stockout Risk at a 95% service level]
